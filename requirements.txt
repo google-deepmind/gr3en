@@ -1,5 +1,5 @@
 absl-py
-torch==2.8
+torch==2.12.1
 torchvision
 diffusers
 accelerate
